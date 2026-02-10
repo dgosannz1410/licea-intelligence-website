@@ -1,0 +1,26 @@
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporales
+*.tmp
+*.temp
+
+# Node modules (si usas npm en el futuro)
+node_modules/
+
+# Archivos de testing (no necesarios en producción)
+test-webhook.html
+INTEGRACION_N8N.md

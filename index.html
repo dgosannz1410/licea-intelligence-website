@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Licea Intelligence Group - Transformamos la gestión comercial de las inmobiliarias mediante ecosistemas de IA integrados con APIs oficiales de Meta">
+    <meta name="keywords" content="IA, Inteligencia Artificial, Inmobiliarias, WhatsApp Business, Automatización, B2B">
+    <title>Licea Intelligence Group | Ecosistemas de IA para Inmobiliarias</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <img src="images/logo.png" alt="Licea Intelligence Group" class="logo">
+                <span class="brand-name">Licea Intelligence Group</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#valor" class="nav-link">Valor Agregado</a>
+                <a href="#resultados" class="nav-link">Resultados</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-label">
+                    <span class="label-icon">🤖</span>
+                    <span class="label-text">Inteligencia Artificial B2B</span>
+                </div>
+                <h1 class="hero-title">
+                    Transformamos la Gestión Comercial de las Inmobiliarias
+                </h1>
+                <p class="hero-subtitle">
+                    Implementamos ecosistemas de IA funcionales integrados con las APIs oficiales de Meta.
+                    Nuestra tecnología no solo automatiza conversaciones, sino que califica y nutre prospectos
+                    en tiempo real para maximizar el cierre de ventas.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contacto" class="btn btn-primary">Solicitar Demostración</a>
+                    <a href="#servicios" class="btn btn-secondary">Conocer Servicios</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-element">
+                    <svg class="hero-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Círculo exterior -->
+                        <circle cx="200" cy="200" r="180" fill="none" stroke="#001A33" stroke-width="1" opacity="0.1" />
+                        <circle cx="200" cy="200" r="140" fill="none" stroke="#001A33" stroke-width="1"
+                            opacity="0.15" />
+                        <circle cx="200" cy="200" r="100" fill="none" stroke="#001A33" stroke-width="1" opacity="0.2" />
+
+                        <!-- Elementos geométricos -->
+                        <rect x="150" y="80" width="100" height="100" fill="none" stroke="#001A33" stroke-width="2"
+                            opacity="0.3" class="rotate-element" />
+                        <polygon points="200,120 230,160 200,200 170,160" fill="#001A33" opacity="0.1"
+                            class="float-element" />
+
+                        <!-- Nodos de conexión -->
+                        <circle cx="200" cy="200" r="8" fill="#001A33" />
+                        <circle cx="120" cy="120" r="6" fill="#001A33" opacity="0.6" />
+                        <circle cx="280" cy="120" r="6" fill="#001A33" opacity="0.6" />
+                        <circle cx="120" cy="280" r="6" fill="#001A33" opacity="0.6" />
+                        <circle cx="280" cy="280" r="6" fill="#001A33" opacity="0.6" />
+
+                        <!-- Líneas de conexión -->
+                        <line x1="200" y1="200" x2="120" y2="120" stroke="#001A33" stroke-width="1" opacity="0.3" />
+                        <line x1="200" y1="200" x2="280" y2="120" stroke="#001A33" stroke-width="1" opacity="0.3" />
+                        <line x1="200" y1="200" x2="120" y2="280" stroke="#001A33" stroke-width="1" opacity="0.3" />
+                        <line x1="200" y1="200" x2="280" y2="280" stroke="#001A33" stroke-width="1" opacity="0.3" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">% Reducción en Tiempo de Respuesta</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">/ 7 Disponibilidad</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-label">x Aumento en Conversión</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">% Cumplimiento con Meta</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Servicios Especializados</h2>
+                <p class="section-subtitle">
+                    Soluciones de IA diseñadas específicamente para el sector inmobiliario
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Servicio 1: Filtrado Inteligente -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="48" height="48" rx="4" fill="none" stroke="#001A33"
+                                stroke-width="2" />
+                            <path d="M 20 24 L 44 24 M 20 32 L 44 32 M 20 40 L 36 40" stroke="#001A33" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="50" cy="14" r="6" fill="#001A33" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Sistemas de Filtrado Inteligente</h3>
+                    <p class="service-description">
+                        Implementamos agentes de IA que califican a los leads de manera automática,
+                        identificando el presupuesto, perfil y urgencia del cliente antes de pasarlo al equipo humano.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">Calificación Automática</span>
+                        <span class="feature-tag">Análisis de Perfil</span>
+                        <span class="feature-tag">Priorización</span>
+                    </div>
+                </div>
+
+                <!-- Servicio 2: Omnicanalidad -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="12" y="8" width="40" height="48" rx="6" fill="none" stroke="#001A33"
+                                stroke-width="2" />
+                            <rect x="16" y="12" width="32" height="6" rx="2" fill="#001A33" opacity="0.3" />
+                            <circle cx="32" cy="50" r="3" fill="#001A33" />
+                            <path d="M 20 24 Q 32 28 44 24" fill="none" stroke="#001A33" stroke-width="2" />
+                            <circle cx="24" cy="32" r="2" fill="#001A33" />
+                            <circle cx="32" cy="32" r="2" fill="#001A33" />
+                            <circle cx="40" cy="32" r="2" fill="#001A33" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Omnicanalidad con API Oficial</h3>
+                    <p class="service-description">
+                        Comunicación fluida y segura a través de WhatsApp garantizando la estabilidad
+                        y el cumplimiento de las políticas de Meta.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">WhatsApp Business</span>
+                        <span class="feature-tag">API Oficial Meta</span>
+                        <span class="feature-tag">Seguridad</span>
+                    </div>
+                </div>
+
+                <!-- Servicio 3: Gestión Dinámica -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="12" width="24" height="32" rx="2" fill="none" stroke="#001A33"
+                                stroke-width="2" />
+                            <rect x="32" y="12" width="24" height="32" rx="2" fill="none" stroke="#001A33"
+                                stroke-width="2" />
+                            <rect x="12" y="16" width="16" height="12" fill="#001A33" opacity="0.2" />
+                            <rect x="36" y="16" width="16" height="12" fill="#001A33" opacity="0.2" />
+                            <line x1="12" y1="32" x2="28" y2="32" stroke="#001A33" stroke-width="1.5" />
+                            <line x1="12" y1="36" x2="24" y2="36" stroke="#001A33" stroke-width="1.5" />
+                            <line x1="36" y1="32" x2="52" y2="32" stroke="#001A33" stroke-width="1.5" />
+                            <line x1="36" y1="36" x2="48" y2="36" stroke="#001A33" stroke-width="1.5" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Gestión Dinámica de Propiedades</h3>
+                    <p class="service-description">
+                        Nuestra IA es capaz de enviar fichas técnicas, imágenes de los inmuebles y
+                        descripciones detalladas de forma instantánea según el interés del usuario.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">Fichas Técnicas</span>
+                        <span class="feature-tag">Envío Automático</span>
+                        <span class="feature-tag">Personalización</span>
+                    </div>
+                </div>
+
+                <!-- Servicio 4: Nurturing -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="16" width="48" height="36" rx="3" fill="none" stroke="#001A33"
+                                stroke-width="2" />
+                            <path d="M 8 24 L 32 40 L 56 24" fill="none" stroke="#001A33" stroke-width="2"
+                                stroke-linejoin="round" />
+                            <circle cx="48" cy="20" r="8" fill="#001A33" opacity="0.2" />
+                            <path d="M 44 20 L 46 22 L 52 16" fill="none" stroke="#001A33" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Automatización de Agendamiento</h3>
+                    <p class="service-description">
+                        Cuando el lead quiera ver la propiedad, el sistema envía un correo con la información
+                        y contacto del cliente a un vendedor real para que convierta ese lead ya filtrado.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">Nurturing</span>
+                        <span class="feature-tag">Email Automático</span>
+                        <span class="feature-tag">Asignación</span>
+                    </div>
+                </div>
+
+                <!-- Servicio 5: Integración -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="20" fill="none" stroke="#001A33" stroke-width="2" />
+                            <circle cx="16" cy="32" r="6" fill="#001A33" opacity="0.3" />
+                            <circle cx="48" cy="32" r="6" fill="#001A33" opacity="0.3" />
+                            <circle cx="32" cy="16" r="6" fill="#001A33" opacity="0.3" />
+                            <circle cx="32" cy="48" r="6" fill="#001A33" opacity="0.3" />
+                            <line x1="22" y1="32" x2="26" y2="32" stroke="#001A33" stroke-width="2" />
+                            <line x1="38" y1="32" x2="42" y2="32" stroke="#001A33" stroke-width="2" />
+                            <line x1="32" y1="22" x2="32" y2="26" stroke="#001A33" stroke-width="2" />
+                            <line x1="32" y1="38" x2="32" y2="42" stroke="#001A33" stroke-width="2" />
+                            <circle cx="32" cy="32" r="4" fill="#001A33" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Integración de Vanguardia</h3>
+                    <p class="service-description">
+                        Tecnología de punta diseñada para integrarse con tus procesos actuales,
+                        reduciendo los tiempos de respuesta de horas a segundos.
+                    </p>
+                    <div class="service-features">
+                        <span class="feature-tag">API Integration</span>
+                        <span class="feature-tag">Tiempo Real</span>
+                        <span class="feature-tag">Escalabilidad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valor Agregado Section -->
+    <section class="valor-agregado" id="valor">
+        <div class="container">
+            <div class="valor-content">
+                <div class="valor-text">
+                    <h2 class="section-title">El Valor Agregado</h2>
+                    <p class="valor-description">
+                        No entregamos un simple "chatbot", sino un <strong>sistema de conversión</strong>
+                        que entiende el contexto inmobiliario y actúa como un asistente de ventas 24/7.
+                    </p>
+                    <div class="valor-features">
+                        <div class="valor-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h4>Comprensión Contextual</h4>
+                                <p>Entiende el lenguaje natural y el contexto inmobiliario específico</p>
+                            </div>
+                        </div>
+                        <div class="valor-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h4>Asistente de Ventas 24/7</h4>
+                                <p>Disponibilidad completa sin interrupciones ni tiempos de espera</p>
+                            </div>
+                        </div>
+                        <div class="valor-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h4>Sistema de Conversión</h4>
+                                <p>Diseñado para maximizar el cierre de ventas, no solo responder preguntas</p>
+                            </div>
+                        </div>
+                        <div class="valor-feature">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-content">
+                                <h4>Aprendizaje Continuo</h4>
+                                <p>Se adapta y mejora con cada interacción para optimizar resultados</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="valor-visual">
+                    <div class="comparison-card">
+                        <div class="comparison-section before">
+                            <h4>Antes</h4>
+                            <ul>
+                                <li>Respuestas en horas</li>
+                                <li>Leads sin calificar</li>
+                                <li>Procesos manuales</li>
+                                <li>Pérdida de oportunidades</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-divider"></div>
+                        <div class="comparison-section after">
+                            <h4>Con Licea IA</h4>
+                            <ul>
+                                <li>Respuestas en segundos</li>
+                                <li>Leads pre-calificados</li>
+                                <li>Automatización inteligente</li>
+                                <li>Máxima conversión</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados Section -->
+    <section class="resultados" id="resultados">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Resultados Tangibles</h2>
+                <p class="section-subtitle">
+                    Impacto medible en tu operación inmobiliaria
+                </p>
+            </div>
+            <div class="resultados-grid">
+                <div class="resultado-card">
+                    <div class="resultado-icon">⚡</div>
+                    <h3>De Horas a Segundos</h3>
+                    <p>Reducción del 95% en tiempo de respuesta inicial a leads</p>
+                </div>
+                <div class="resultado-card">
+                    <div class="resultado-icon">🎯</div>
+                    <h3>Calificación Precisa</h3>
+                    <p>100% de leads filtrados antes de llegar al equipo de ventas</p>
+                </div>
+                <div class="resultado-card">
+                    <div class="resultado-icon">📈</div>
+                    <h3>Aumento en Conversión</h3>
+                    <p>Hasta 3x más cierres gracias a la atención inmediata y personalizada</p>
+                </div>
+                <div class="resultado-card">
+                    <div class="resultado-icon">🔒</div>
+                    <h3>Cumplimiento Total</h3>
+                    <p>100% compatible con políticas de Meta y regulaciones de datos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">¿Listo para Transformar tu Gestión Comercial?</h2>
+                <p class="cta-subtitle">
+                    Agenda una demostración personalizada y descubre cómo nuestros ecosistemas de IA
+                    pueden multiplicar tus conversiones
+                </p>
+                <a href="#contacto" class="btn btn-primary btn-large">Solicitar Demostración Gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <h2 class="section-title">Contacto</h2>
+                    <p class="contacto-description">
+                        Estamos listos para ayudarte a implementar la solución de IA perfecta para tu inmobiliaria.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>ventas@liceaintelgroup.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-text">
+                                <h4>WhatsApp Business</h4>
+                                <p>+52 55 1289 3685</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🌎</div>
+                            <div class="contact-text">
+                                <h4>Ubicación</h4>
+                                <p>México</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacto-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="empresa">Empresa / Inmobiliaria</label>
+                            <input type="text" id="empresa" name="empresa" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Corporativo</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Licea Intelligence Group" class="footer-logo">
+                    <p class="footer-tagline">
+                        Ecosistemas de IA para Inmobiliarias
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Filtrado Inteligente</a></li>
+                        <li><a href="#servicios">Omnicanalidad</a></li>
+                        <li><a href="#servicios">Gestión de Propiedades</a></li>
+                        <li><a href="#servicios">Automatización</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#valor">Valor Agregado</a></li>
+                        <li><a href="#resultados">Resultados</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacidad.html">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Licea Intelligence Group. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
